@@ -1,0 +1,6 @@
+equipment_id,name,category,status,created_date,description
+1,pantalla,tec,AVAILABLE,2026-01-02,no
+pantalla,salir,s,AVAILABLE,2026-01-02,s
+1,pantalla,tec,AVAILABLE,2026-01-02,no
+2,teclado,tec,AVAILABLE,2026-01-02,no hay
+1,pan,tec,AVAILABLE,2026-01-02,no

@@ -1,0 +1,8 @@
+{
+  "files": {
+    "users": "data/users.csv",
+    "equipment": "data/equipment.csv"
+  },
+  "login_attempts": 3,
+  "default_equipment_status": "AVAILABLE"
+}
